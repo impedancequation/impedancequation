@@ -1,57 +1,95 @@
-<h1 align="center">Hi folks! I'm Irsyad <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"</h1>
+<!-- Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:35d0c0&height=220&section=header&text=Muhammad%20Irsyad%20Agusrizal&fontSize=40&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Telecommunications%20Engineer%20%C2%B7%20IoT%20%C2%B7%20Networking%20%C2%B7%20Security&descSize=16&descAlignY=60" alt="Muhammad Irsyad Agusrizal" width="100%" />
+</p>
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+<h2 align="center">Hi folks! I’m Irsyad 👋</h2>
+
+<p align="center">
+  <a href="https://github.com/impedancequation">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=35D0C0&center=true&vCenter=true&width=720&lines=Telecommunications+Engineering+graduate;I+build+networks%2C+IoT+systems+and+security+tools;Open+to+roles+abroad" alt="Typing intro" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/muhammad-irsyad-agusrizal"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:muhammadirsyadagusrizal@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=impedancequation&label=Profile%20views&color=35d0c0&style=for-the-badge" alt="Profile views" />
+</p>
+
+---
 
 ## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
+
+- 🎓 Telecommunications Engineering graduate from Telkom University, based in Indonesia.
+- 🔬 Lab assistant at the IoT Research Lab, Mobile Communication Laboratory.
+- 🔥 Did a Palo Alto firewall migration (PA-220 to PA-440) during my internship at Pertamina Hulu Energi Jambi Merang.
+- 🛡️ Built a cyber threat intelligence web app for Indonesian data breaches as my final-year thesis.
+- 🌏 Looking for roles abroad in oil and gas, cybersecurity, manufacturing and telecommunications.
 
 ## 📊 GitHub Stats & Trophies
+
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=impedancequation"><img src="https://www.gitskins.com/api/section/stats?username=impedancequation&theme=github-dark&mode=dark" alt="impedancequation's GitHub Stats" width="49%" /></a>
-  <img src="https://streak-stats.demolab.com/?user=impedancequation&theme=nightowl&hide_border=true&cache_seconds=86400" alt="impedancequation's GitHub Streak" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=impedancequation&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub Stats" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=impedancequation&theme=tokyonight&hide_border=true&border_radius=12&cache_seconds=86400" alt="GitHub Streak" width="49%" />
 </p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=impedancequation&theme=github-dark&mode=dark" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=impedancequation&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" alt="Top Languages" />
 </p>
+
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=impedancequation&theme=github-dark&mode=dark" alt="Muhammad Irsyad Agusrizal's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=impedancequation&theme=github-dark&mode=dark" alt="impedancequation's Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=impedancequation&theme=tokyo-night&hide_border=true&area=true&bg_color=0f1115&color=35d0c0&line=35d0c0&point=ffffff" alt="Activity Graph" width="100%" />
 </p>
 
 ## 🛠️ Languages & Tools
 
-> ## Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
+<details open>
+<summary><b>Programming Languages</b></summary>
+<br />
+<p align="center"><img src="https://skillicons.dev/icons?i=js,ts,py,java,cpp,php&theme=dark" alt="Programming Languages" /></p>
+</details>
 
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+<details open>
+<summary><b>Frontend</b></summary>
+<br />
+<p align="center"><img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap&theme=dark" alt="Frontend" /></p>
+</details>
 
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+<details open>
+<summary><b>Backend</b></summary>
+<br />
+<p align="center"><img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Backend" /></p>
+</details>
 
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+<details open>
+<summary><b>Database</b></summary>
+<br />
+<p align="center"><img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite&theme=dark" alt="Database" /></p>
+</details>
 
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
+<details open>
+<summary><b>DevOps & Cloud</b></summary>
+<br />
+<p align="center"><img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,azure,jenkins&theme=dark" alt="DevOps and Cloud" /></p>
+</details>
 
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
+<details open>
+<summary><b>Tools</b></summary>
+<br />
+<p align="center"><img src="https://skillicons.dev/icons?i=git,vscode,figma,postman,webpack,vite&theme=dark" alt="Tools" /></p>
+</details>
 
 ## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/muhammad-irsyad-agusrizal" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:muhammadirsyadagusrizal@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=impedancequation&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=impedancequation&theme=github-dark&mode=dark" />
-  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=impedancequation&theme=github-dark&mode=dark" />
-</picture>
+<p align="center">
+  <a href="https://www.linkedin.com/in/muhammad-irsyad-agusrizal" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="40" /></a>
+  &nbsp;&nbsp;
+  <a href="mailto:muhammadirsyadagusrizal@gmail.com" target="_blank"><img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" height="40" /></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/impedancequation" target="_blank"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" height="40" /></a>
+</p>
 
-<div align="center">
-  <!---->
-</div>
-
-<p align="center"><sub>Muhammad Irsyad Agusrizal · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=impedancequation">GitSkins</a></sub></p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:35d0c0,50:203a43,100:0f2027&height=120&section=footer" alt="Footer" width="100%" />
+</p>
