@@ -1,4 +1,6 @@
-<h1 align="center">Hi folks! I'm Irsyad <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"</h1>
+<h1 align="center">
+  <img src="https://readmes.pages.dev/text/say/Hi%20folks!%20I'm%20Irsyad/typing/size-48" alt="Hi folks! I'm Irsyad" />
+</h1>
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
@@ -6,11 +8,6 @@
 - 💡 <em>✏️ A sentence about you and what you do.</em>
 
 ## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=impedancequation"><img src="https://www.gitskins.com/api/section/stats?username=impedancequation&theme=github-dark&mode=dark" alt="impedancequation's GitHub Stats" width="49%" /></a>
-  <img src="https://streak-stats.demolab.com/?user=impedancequation&theme=nightowl&hide_border=true&cache_seconds=86400" alt="impedancequation's GitHub Streak" width="49%" />
-</p>
-
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=impedancequation&theme=github-dark&mode=dark" alt="Top Languages" />
 </p>
