@@ -1,0 +1,54 @@
+<svg viewBox="0 0 400 270" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cassette mixtape: Boombastic by Shaggy">
+  <style>
+    .sans { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+    .tape-line { stroke: #7a5632; stroke-width: 2; stroke-linecap: round; }
+    @media (prefers-reduced-motion: reduce) { .progress { display: none; } }
+  </style>
+
+  <!-- card + cassette body -->
+  <rect x="3" y="3" width="394" height="264" rx="18" fill="#12161c" stroke="#2a313a" stroke-width="2"/>
+  <rect x="20" y="18" width="360" height="176" rx="14" fill="#0e1217" stroke="#2a313a"/>
+
+  <!-- paper label -->
+  <rect x="32" y="30" width="336" height="152" rx="10" fill="#f2e9d6"/>
+  <text class="sans" x="52" y="76" font-size="36" font-weight="800" fill="#1b1b1b" letter-spacing="-0.5">Boombastic</text>
+  <text class="sans" x="52" y="100" font-size="18" fill="#5a544b">Shaggy</text>
+
+  <!-- tape window -->
+  <rect x="84" y="114" width="232" height="56" rx="28" fill="#14181e"/>
+  <path class="tape-line" d="M126 160 Q200 150 274 160"/>
+
+  <!-- left reel -->
+  <circle cx="126" cy="142" r="19" fill="#0a0d11" stroke="#3a424d" stroke-width="1.5"/>
+  <circle cx="126" cy="142" r="14" stroke="#6b4a2a" stroke-width="2"/>
+  <g>
+    <line x1="126" y1="130" x2="126" y2="154" stroke="#f3efe6" stroke-width="3" stroke-linecap="round"/>
+    <line x1="115.6" y1="136" x2="136.4" y2="148" stroke="#f3efe6" stroke-width="3" stroke-linecap="round"/>
+    <line x1="115.6" y1="148" x2="136.4" y2="136" stroke="#f3efe6" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="126" cy="142" r="3.2" fill="#0a0d11"/>
+    <animateTransform attributeName="transform" type="rotate" from="0 126 142" to="360 126 142" dur="2.6s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- right reel -->
+  <circle cx="274" cy="142" r="19" fill="#0a0d11" stroke="#3a424d" stroke-width="1.5"/>
+  <circle cx="274" cy="142" r="14" stroke="#6b4a2a" stroke-width="2"/>
+  <g>
+    <line x1="274" y1="130" x2="274" y2="154" stroke="#f3efe6" stroke-width="3" stroke-linecap="round"/>
+    <line x1="263.6" y1="136" x2="284.4" y2="148" stroke="#f3efe6" stroke-width="3" stroke-linecap="round"/>
+    <line x1="263.6" y1="148" x2="284.4" y2="136" stroke="#f3efe6" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="274" cy="142" r="3.2" fill="#0a0d11"/>
+    <animateTransform attributeName="transform" type="rotate" from="0 274 142" to="360 274 142" dur="2.6s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- progress bar -->
+  <rect x="32" y="212" width="336" height="5" rx="2.5" fill="#2b3138"/>
+  <rect class="progress" x="32" y="212" width="0" height="5" rx="2.5" fill="#00b3a4">
+    <animate attributeName="width" values="0;336;336" keyTimes="0;0.92;1" dur="26s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- screws -->
+  <circle cx="72" cy="244" r="5.5" fill="#0a0d11" stroke="#2a313a"/>
+  <circle cx="152" cy="244" r="5.5" fill="#0a0d11" stroke="#2a313a"/>
+  <circle cx="248" cy="244" r="5.5" fill="#0a0d11" stroke="#2a313a"/>
+  <circle cx="328" cy="244" r="5.5" fill="#0a0d11" stroke="#2a313a"/>
+</svg>
