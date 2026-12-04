@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readmes.pages.dev/text/say/Hi%20folks!%20I'm%20Irsyad/typing/size-48" alt="Hi folks! I'm Irsyad" />
+  <img src="https://readmes.pages.dev/text/say/Hi%20folks!%20I'm%20Irsyad/typing/size-48" alt="WAGWAN BRUV!, PEOPLE CALL ME IRSYAD" />
 </h1>
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 <div align="center">
