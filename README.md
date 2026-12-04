@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readmes.pages.dev/text/say/Hi%20folks!%20I'm%20Irsyad/typing/size-48" alt="Hi folks! I'm Irsyad" />
+  <img src="https://readmes.pages.dev/text/say/WAGWAN%20BRUV!%20/typing/size-48" alt="WAGWAN BRUV!" />
 </h1>
 
 <table width="100%">
