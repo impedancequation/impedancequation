@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readmes.pages.dev/text/say/WAGWAN%20BRUV!%20/typing/size-48" alt="WAGWAN BRUV!"/>
+  <img src="https://readmes.pages.dev/text/say/HELLO%20THERE,%20I'M%20IRSYAD!%20/typing/size-48" alt="HELLO THERE, I'M IRSYAD!"/>
 </h1>
 
 <div align="center">
