@@ -1,4 +1,4 @@
-<svg viewBox="0 0 1000 92" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Section 05 — THE ROUTE">
+<svg viewBox="0 0 1000 92" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Section 05 — THE ROUTE"><style>@keyframes rv{0%{opacity:0;transform:translateX(-60px) scaleX(.02) skewY(-4deg);filter:blur(8px)}9%,88%{opacity:1;transform:none;filter:none}100%{opacity:0;transform:translateX(60px) scaleX(.02) skewY(4deg);filter:blur(8px)}}.rv{transform-box:fill-box;transform-origin:left center;animation:rv 10s ease-in-out infinite;animation-delay:0.0s}@media (prefers-reduced-motion:reduce){.rv{animation:none}}</style><g class="rv">
   <style>
     :root { --rule: #C0C0C0; --muted: #888888; --accent: #555555; --ghost: #CCCCCC; }
     @media (prefers-color-scheme: dark) {
@@ -22,4 +22,4 @@
     <text class="mono" x="952" y="58" font-size="11" fill="var(--muted)" letter-spacing="2" text-anchor="end">~/04-journey</text>
   </g>
   <line class="draw" x1="278" y1="53" x2="840" y2="53"/>
-</svg>
+</g></svg>
