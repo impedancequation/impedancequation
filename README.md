@@ -2,13 +2,6 @@
   <img src="https://readmes.pages.dev/text/say/WAGWAN%20BRUV!%20/typing/size-48" alt="WAGWAN BRUV!"/>
 </h1>
 
-<table width="100%">
-  <tr>
-    <td width="50%" align="center" valign="middle"><img src="assets/mixtape.svg" alt="Boombastic by Shaggy" width="100%" /></td>
-    <td width="50%" align="center" valign="middle"><img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" /></td>
-  </tr>
-</table>
-
 <div align="center">
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/header-v1.svg"/><img src="assets/header-v1.svg" alt="Muhammad Irsyad Agusrizal"/></picture>
